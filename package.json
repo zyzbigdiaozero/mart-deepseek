@@ -1,0 +1,16 @@
+﻿{
+    "name":  "rainy-corner-mart",
+    "private":  true,
+    "version":  "1.0.0",
+    "type":  "module",
+    "scripts":  {
+                    "build":  "node build.mjs",
+                    "serve":  "node serve.mjs",
+                    "verify":  "node tools/verify.mjs"
+                },
+    "dependencies":  {
+                         "esbuild":  "^0.24.0",
+                         "puppeteer-core":  "^23.11.1",
+                         "three":  "^0.170.0"
+                     }
+}
